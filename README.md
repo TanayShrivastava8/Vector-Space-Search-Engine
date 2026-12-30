@@ -27,6 +27,22 @@ python3 vsm_ir_engine.py
 # Run regression tests for bugs I hit while building this
 python3 test_my_vsm.py
 ```
+### Example Output
+
+```text
+What do you want to search about ?
+reward model
+#1 | Score: 0.4743 | Reward hacking happens when a model exploits loopholes in its reward function instead of achieving the intended goal.
+#2 | Score: 0.1768 | Red teaming systematically tests a model with adversarial prompts to uncover unsafe behavior or failure modes.
+#3 | Score: 0.1667 | Mechanistic interpretability aims to reverse engineer neural network weights to understand how a model computes answers.
+#4 | Score: 0.1581 | Distribution shift causes a model to fail when test data differs from the training data distribution.
+#5 | Score: 0.1361 | Sycophancy is the failure mode where a language model agrees with a user even when the user is wrong.
+What do you want to search about ?
+banana
+No Matching Documents Found
+What do you want to search about ?
+exit
+```
 
 ---
 
